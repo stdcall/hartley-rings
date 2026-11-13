@@ -1,0 +1,17 @@
+{
+  "max_line_length": 80,
+  "chapter_files": "content/([0-9]{2}|[a-d]-[0-9]{2})-[a-z0-9-]+\\.typ",
+  "item_references": true,
+  "literal_references": {
+    "content/02-subrings.typ": {
+      "[@bib:MacLane1967], p.~49, Theorem~12": "Theorem 12 of the cited work."
+    }
+  },
+  "local_markup": {
+    "content/10-abelian-groups.typ": {
+      "#block(above: 21.4pt, below: 17pt, text(spacing: 100%, table(": "The conversion table (p. 152), the book's only ruled table: its space above and below as printed, and plain word spaces so that its long entries fit the measure.",
+      "#block(above: 7.9pt, below: 6.9pt, table(": "The six groups of order 360 with their torsion invariants (p. 156), a table of two columns: the space around it as printed.",
+      "#box(width: 0pt, hide($($))": "The braced rows of the Z-action (p. 151): each left side takes the height of a bracket, so that both columns of the pair share their baselines."
+    }
+  }
+}

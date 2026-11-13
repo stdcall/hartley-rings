@@ -1,0 +1,182 @@
+[
+  {
+    "file": "checks/lean/RingsModules/RingAxioms.lean",
+    "declarations": [
+      "RingsModules.RingAxioms.ring_signs",
+      "RingsModules.RingAxioms.ring_signs_of_nonUnitalRing",
+      "RingsModules.RingAxioms.cancellation",
+      "RingsModules.RingAxioms.idempotent_domain",
+      "RingsModules.RingAxioms.finite_domain_isField"
+    ],
+    "book": "Lemma 1.2 (p. 11): r0 = 0r = 0, (-r)s = r(-s) = -(rs), (-r)(-s) = rs, proved as in the book from an Abelian group under + and the two distributive laws only, then applied to mathlib's NonUnitalRing (the book's ring: no 1, multiplication not necessarily commutative). Lemma 1.4 (p. 13), the cancellation law: in a commutative ring without zero divisors (the book's definition of a zero divisor) a != 0 and ax = ay give x = y. Exercise 5 (p. 14): an integral domain with x^2 = x for all x has exactly the two elements 0 != 1 (Nat.card R = 2). Exercise 7 (p. 14): a finite integral domain is a field, by the hint (x -> ax is injective, hence surjective).",
+    "limitations": "Lemma 1.2 uses no associativity of multiplication, as in the book's proof; the cancellation law does not use 1 != 0. Not covered: the generalized associative law (1.3) and the other exercises of Chapter 1 (checked in checks/sage/ch01-04.py where computable).",
+    "passages": [
+      "lem:ring-signs",
+      "lem:cancellation",
+      "ex:idempotent-domain",
+      "ex:finite-domain"
+    ]
+  },
+  {
+    "file": "checks/lean/RingsModules/MaximalIdeals.lean",
+    "declarations": [
+      "RingsModules.MaximalIdeals.subring_of_int_eq",
+      "RingsModules.MaximalIdeals.multiples_isSubring",
+      "RingsModules.MaximalIdeals.subring_of_int_isIdeal",
+      "RingsModules.MaximalIdeals.bookMaximal_iff_isMaximal",
+      "RingsModules.MaximalIdeals.bookMaximal_iff_isField",
+      "RingsModules.MaximalIdeals.printedMaximal_top",
+      "RingsModules.MaximalIdeals.not_isField_quotient_top",
+      "RingsModules.MaximalIdeals.printed_exercise_fails"
+    ],
+    "book": "Lemma 2.17 (p. 29): the subrings of Z (in the book's sense, not necessarily containing 1: NonUnitalSubring Z) are exactly the sets nZ, n >= 0; and the remark after it: every subring of Z is an ideal. Exercise 12 (p. 31) with the definition as corrected: an ideal M of a commutative ring R with 1 is maximal (M != R and there is no ideal J with M < J < R) iff M is maximal in mathlib's sense iff R/M is a field. The printed definition (no ideal J with M < J < R, without M != R) makes R itself maximal, and R/R = {0} is not a field, so the printed exercise fails in every commutative ring with 1.",
+    "limitations": "Lemma 2.17 is derived from mathlib's Int.subgroup_cyclic (every additive subgroup of Z is cyclic), not by the book's argument with the least positive element. The first part of Exercise 12 (a field iff exactly two ideals), Exercises 13* and 14* are not formalized (checked in finite cases in checks/sage/ch01-04.py).",
+    "passages": [
+      "lem:subrings-of-integers",
+      "ex:maximal-ideal"
+    ]
+  },
+  {
+    "file": "checks/lean/RingsModules/Factorization.lean",
+    "declarations": [
+      "RingsModules.Factorization.bookPartialOrder_iff",
+      "RingsModules.Factorization.associates_iff_unit",
+      "RingsModules.Factorization.divides_on_classes",
+      "RingsModules.Factorization.norm5",
+      "RingsModules.Factorization.norm5_nonneg",
+      "RingsModules.Factorization.no_zero_divisors5",
+      "RingsModules.Factorization.isUnit5_iff",
+      "RingsModules.Factorization.norm5_ne_two_three",
+      "RingsModules.Factorization.factor_norm_one",
+      "RingsModules.Factorization.irreducible5_of_norm",
+      "RingsModules.Factorization.six_two_ways",
+      "RingsModules.Factorization.four_irreducible",
+      "RingsModules.Factorization.two_not_associated",
+      "RingsModules.Factorization.two_not_prime",
+      "RingsModules.Factorization.not_ufd",
+      "RingsModules.Factorization.normI",
+      "RingsModules.Factorization.nearest_multiple",
+      "RingsModules.Factorization.gaussian_ed1",
+      "RingsModules.Factorization.gaussian_ed2"
+    ],
+    "book": "Lemma 4.4 (iv), (v) (pp. 53-54): in an integral domain a ~ b (a | b and b | a) iff b = au for a unit u; [a] | [b] <=> a | b is independent of representatives (Associates.mk_le_mk_iff_dvd) and is a partial ordering in the book's sense (transitive, and a rho b and b rho a <=> a = b); bookPartialOrder_iff shows that the printed <=> adds reflexivity, so this is the usual reflexive partial ordering. The Example of R = {a + b sqrt(-5)} (pp. 56-57) in mathlib's Zsqrtd (-5): n(alpha) = a^2 + 5b^2, R has no zero divisors, its units are +-1, no element has norm 2 or 3, 6 = 2.3 = (1 + sqrt(-5))(1 - sqrt(-5)) (formula (*)), 2, 3, 1 +- sqrt(-5) are irreducible, 2 is not associated to 1 +- sqrt(-5), 2 is not prime (p. 57), hence R is not a UFD. Worked Example 2 (pp. 65-66): for the Gaussian integers (Zsqrtd (-1)) and phi(r) = a^2 + b^2, ED1 (a | b, b != 0 give phi(a) <= phi(b)) and ED2 (a = bq + r with phi(r) < phi(b)), with q a Gaussian integer nearest to a/b, proved from first principles (|2(x - nq)| <= n for a nearest multiple).",
+    "limitations": "Irreducible and Prime are mathlib's, which agree with Definitions 4.5 and 4.7; not_ufd uses mathlib's UniqueFactorizationMonoid (irreducibles are prime), equivalent to the book's UFD in an integral domain by Theorem 4.10, which is not formalized; the book's argument (UF2 fails for 6) is given by six_two_ways, four_irreducible and two_not_associated. Mathlib's GaussianInt is not used (its oleans are not prebuilt locally). Not covered: the Euclidean algorithm and the hcf of 11 + 7i and 3 + 7i (exact computation in checks/sage/ch01-04.py), Theorems 4.10, 4.14 and the other lemmas of the chapter.",
+    "passages": [
+      "lem:divisibility-ideals",
+      "eq:six-two-factorizations",
+      "def:irreducible",
+      "def:prime",
+      "exm:gaussian-integers-euclidean"
+    ]
+  },
+  {
+    "file": "checks/lean/RingsModules/FreeModules.lean",
+    "declarations": [
+      "RingsModules.FreeModules.rank_invariant",
+      "RingsModules.FreeModules.card_basis_eq",
+      "RingsModules.FreeModules.submodule_free_rank_le",
+      "RingsModules.FreeModules.adapted_bases",
+      "RingsModules.FreeModules.free_of_fg_torsion_free",
+      "RingsModules.FreeModules.zero_ring_bases"
+    ],
+    "book": "Theorem 7.2 (p. 101): if F is freely generated by n elements over a commutative ring R with 1 != 0, every basis of F (finite or infinite) has exactly n elements (the book states it for a PID; the general commutative case is Exercise 16 of Chapter 6, p. 96, whose hypothesis 1 != 0 is added: over the zero ring ZMod 1 the zero module has bases of 0 and of 1 elements, zero_ring_bases). Theorem 7.8 (p. 107): over a PID every submodule of a free module of finite rank s is free of rank <= s. Theorem 7.1 without condition (b): there are bases {f_1, ..., f_s} of F and of N with the basis elements of N equal to non-zero multiples d_i f_i of distinct f_i. Corollary 8.4 = Lemma 9.3: an FG torsion-free module over a PID is free, torsion-free in the book's sense (r m = 0 implies r = 0 or m = 0, Definition 6.2).",
+    "limitations": "Derived from mathlib (mk_eq_mk_of_basis for rings with invariant basis number, Submodule.basisOfPid, Basis.card_le_card_of_submodule, Submodule.smithNormalForm, Module.free_of_finite_type_torsion_free'), not by the book's arguments (induction on n, the splitting lemma 7.7, the matrix reduction). Not covered: the divisibility d_1 | d_2 | ... | d_s of Theorem 7.1 (b) and Theorem 7.10 (tested on random matrices in checks/sage/ch05-09.py).",
+    "passages": [
+      "th:rank-invariant",
+      "th:submodules-free",
+      "th:adapted-bases",
+      "cor:torsion-free-is-free",
+      "lem:torsion-free-fg-free",
+      "ex:invariant-basis-number"
+    ]
+  },
+  {
+    "file": "checks/lean/RingsModules/InvariantFactors.lean",
+    "declarations": [
+      "RingsModules.InvariantFactors.chain_dvd",
+      "RingsModules.InvariantFactors.eq_zero_of_prod_eq_zero",
+      "RingsModules.InvariantFactors.associated_of_prod_associated",
+      "RingsModules.InvariantFactors.zero_case_occurs"
+    ],
+    "book": "Theorem 7.15 (p. 116), the deduction from formula (9): in a commutative ring without zero divisors, if d_1 | ... | d_u, d'_1 | ... | d'_u and d_1 ... d_i ~ d'_1 ... d'_i for 0 <= i <= u, then d_i ~ d'_i for all i. Both cases of the proof as corrected: e'_i != 0 (cancellation of e'_i, as printed) and e'_i = 0 (then e_i = 0, some d_j and d'_k with j, k <= i vanish, and the chains give d_(i+1) = d'_(i+1) = 0), the case the printed proof omits; it occurs for diag(1, 0, 0).",
+    "limitations": "Indices from 0 (the book's d_(k+1) is d k); e_i is the product over range i. Not covered: Lemma 7.14 (the invariance of the determinantal ideals J_i, tested on random matrices in checks/sage/ch05-09.py) and the computation J_i(D) = (d_1 ... d_i).",
+    "passages": [
+      "th:invariant-factors-unique",
+      "eq:minor-products"
+    ]
+  },
+  {
+    "file": "checks/lean/RingsModules/PrimaryCyclic.lean",
+    "declarations": [
+      "RingsModules.PrimaryCyclic.isCoprime_or_isCoprime",
+      "RingsModules.PrimaryCyclic.not_prime_power_counterexample"
+    ],
+    "book": "Lemma 9.5 (pp. 143-144), in terms of multipliers: Z = R/p^a R (Theorem 6.11), an endomorphism of Z is multiplication by some a in R and an automorphism iff a is coprime to p^a; phi + psi = 1 becomes p^a | a + b - 1. Over a PID, with p prime and a >= 1, a or b is coprime to p^a. The prime-power hypothesis is needed: in ZZ_6, 3 + 4 = 1 and neither 3 nor 4 is coprime to 6.",
+    "limitations": "The correspondence between endomorphisms of R/p^a R and multipliers a is not formalized, nor the rest of the cancellation Lemma 9.4 (its proof is checked step by step for all pairs of decompositions of twelve Abelian groups of order <= 36 in checks/sage/ch05-09.py).",
+    "passages": [
+      "lem:endomorphism-sum-automorphism"
+    ]
+  },
+  {
+    "file": "checks/lean/RingsModules/FiniteAbelianGroups.lean",
+    "declarations": [
+      "RingsModules.FiniteAbelianGroups.nsol_congr",
+      "RingsModules.FiniteAbelianGroups.nsol_prod",
+      "RingsModules.FiniteAbelianGroups.crt",
+      "RingsModules.FiniteAbelianGroups.c12",
+      "RingsModules.FiniteAbelianGroups.c2c6",
+      "RingsModules.FiniteAbelianGroups.c12_not_iso",
+      "RingsModules.FiniteAbelianGroups.a1",
+      "RingsModules.FiniteAbelianGroups.a2",
+      "RingsModules.FiniteAbelianGroups.a3",
+      "RingsModules.FiniteAbelianGroups.a4",
+      "RingsModules.FiniteAbelianGroups.a5",
+      "RingsModules.FiniteAbelianGroups.a6",
+      "RingsModules.FiniteAbelianGroups.inv23_congr",
+      "RingsModules.FiniteAbelianGroups.inv23_values",
+      "RingsModules.FiniteAbelianGroups.inv23_pairwise_distinct",
+      "RingsModules.FiniteAbelianGroups.a4_not_iso_a6",
+      "RingsModules.FiniteAbelianGroups.we1_certificate",
+      "RingsModules.FiniteAbelianGroups.we3_certificate"
+    ],
+    "book": "Chapter 10. The Example on p. 155: C_12 = C_4 + C_3, C_2 + C_6 = C_2 + C_2 + C_3, and C_12 is not isomorphic to C_2 + C_6. The Worked Example on pp. 155-156: the six decompositions A_1 = C_8 + C_9 + C_5 = C_360, A_2 = C_3 + (C_8 + C_3 + C_5) = C_3 + C_120, A_3 = C_2 + C_180, A_4 = (C_2 + C_3) + (C_4 + C_3 + C_5) = C_6 + C_60, A_5 = C_2 + C_2 + C_90, A_6 = C_2 + (C_2 + C_3) + (C_2 + C_3 + C_5) = C_2 + C_6 + C_30 as explicit isomorphisms (collecting up summands of coprime orders, 8.13, by the Chinese remainder theorem), and the six groups pairwise non-isomorphic: the numbers of solutions of 2x = 0 and 3x = 0 (Exercise 11, p. 165) are an isomorphism invariant, multiplicative on direct sums, with the six distinct values (2, 3), (2, 9), (4, 3), (4, 9), (8, 3), (8, 9). Worked Examples 1 and 3 of Section 5 (pp. 162-164): P R Q = diag(1, 17) for the relations of B with P, Q invertible over Z; X T Y = diag(1, 3, 0) with X, Y of p. 121 and U = X^(-1) as printed.",
+    "limitations": "C_n is ZMod n and the direct sum is the product. Not covered: the classification theorems 10.1 and 10.3 (uniqueness of invariants is not in mathlib), that the six groups are all Abelian groups of order 360 (checked against all partitions of the exponents and GAP's small group library in checks/sage/ch10-12.py), and the passage from an equivalence of relation matrices to an isomorphism of the presented groups.",
+    "passages": [
+      "sec:finite-abelian-groups",
+      "pg:groups-of-order-360",
+      "ex:solutions-of-px",
+      "exm:invariants-two-generators",
+      "exm:subgroups-of-decomposition"
+    ]
+  },
+  {
+    "file": "checks/lean/RingsModules/CanonicalForms.lean",
+    "declarations": [
+      "RingsModules.CanonicalForms.prod_dvd_pow",
+      "RingsModules.CanonicalForms.same_prime_factors",
+      "RingsModules.CanonicalForms.cayley_hamilton",
+      "RingsModules.CanonicalForms.charpoly_diag_sum",
+      "RingsModules.CanonicalForms.inv_mul_mul_eq",
+      "RingsModules.CanonicalForms.a3",
+      "RingsModules.CanonicalForms.a3_charpoly",
+      "RingsModules.CanonicalForms.a3_annihilators",
+      "RingsModules.CanonicalForms.a3_jcf",
+      "RingsModules.CanonicalForms.a4",
+      "RingsModules.CanonicalForms.a4_charmatrix",
+      "RingsModules.CanonicalForms.a4_reduction",
+      "RingsModules.CanonicalForms.a4_rational",
+      "RingsModules.CanonicalForms.a4_primary_rational",
+      "RingsModules.CanonicalForms.a4_jordan"
+    ],
+    "book": "Chapter 11: 11.28 (Cayley-Hamilton: ch A annihilates A and min A | ch A, from mathlib); the step of 11.26 (ii) ch(A_1 + A_2) = ch A_1 ch A_2 for a diagonal sum; 11.29: d_1 ... d_s | d_s^s when every d_i | d_s, and min and ch have the same prime factors given ch = d_1 ... d_s, d_i | min (11.26) and min | ch (11.28). Worked Example 1 (pp. 187-188): ch A = (x - 2)(x - 1)^2, (A - 2 1_3)(A - 1_3) != 0, (A - 2 1_3)(A - 1_3)^2 = 0, and X^(-1) A X = [2] + J(1, 2) for an explicit X with det X = 1. Chapter 12: the reduction of x 1_4 - A in Section 3 as a certificate over Z[x], X X^(-1) = 1 with X as printed (p. 199) and X^(-1) (x 1_4 - A) Y = diag(1, 1, x - 1, (x - 1)^2 (x - 2)) with X^(-1), Y the products of the printed row and column operations (first stage C_2 - (x - 1) C_1, as corrected); T^(-1) A T = R, U^(-1) A U = P, W^(-1) A W = J (pp. 200-202) from A T = T R and det T = 1 etc., the check suggested on p. 200.",
+    "limitations": "The book's field is Q (Q[x]); the examples are integral and are proved over Z (Z[x]). Not covered: the existence and uniqueness of the canonical forms (11.16-11.23), 11.26 itself (its conclusions are hypotheses of same_prime_factors), that min A = (x - 2)(x - 1)^2 (only the two annihilator facts the book computes), and 12.3 (that the diagonal matrix gives the torsion invariants); these examples are recomputed independently in checks/sage/ch10-12.py.",
+    "passages": [
+      "cor:cayley-hamilton",
+      "lem:min-ch-rational",
+      "cor:same-irreducible-factors",
+      "exm:jcf-three-by-three",
+      "sec:rational-canonical-form",
+      "sec:primary-jordan-forms"
+    ]
+  }
+]

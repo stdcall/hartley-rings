@@ -1,0 +1,832 @@
+{
+  "entries": [
+    {
+      "id": "power-set-number-of-subsets",
+      "printed_page": "7",
+      "place": "Ring Example 6",
+      "original": "thus the total number on subsets is $2^n$",
+      "corrected": "thus the total number of subsets is $2^n$",
+      "reason": "Misprint.",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "power-set-ring-structure-on",
+      "printed_page": "7",
+      "place": "Ring Example 6",
+      "original": "we can always put a ring structure of a power set",
+      "corrected": "we can always put a ring structure on a power set",
+      "reason": "Misprint.",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "venn-in-terms-of",
+      "printed_page": "7",
+      "place": "Ring Example 6",
+      "original": "visualized is terms of the appropriate Venn diagrams",
+      "corrected": "visualized in terms of the appropriate Venn diagrams",
+      "reason": "Misprint.",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "commutative-rings-elements",
+      "printed_page": "12",
+      "place": "§3, Commutative rings",
+      "original": "holds for arbitrary elements of $a, b$ of the ring",
+      "corrected": "holds for arbitrary elements $a, b$ of the ring",
+      "reason": "Misprint: a repeated «of».",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "ideal-definition-capital-k",
+      "printed_page": "20",
+      "place": "2.5 Definition",
+      "original": "whenever $x in R$, $k in K$ then $x k in k$ and $k x in k$",
+      "corrected": "whenever $x in R$, $k in K$ then $x k in K$ and $k x in K$",
+      "reason": "Misprint: the products must lie in the ideal $K$, not in the element $k$.",
+      "verified_by": "Sense of the definition; the kernel computation just before it ($x k, k x in ker phi.alt$)."
+    },
+    {
+      "id": "ideal-condition-iii-capital-k",
+      "printed_page": "20",
+      "place": "after 2.5 Definition, condition (iii)",
+      "original": "$k in K, x in R => x k, k x in k$",
+      "corrected": "$k in K, x in R => x k, k x in K$",
+      "reason": "Misprint, as in 2.5.",
+      "verified_by": "The condition $K R union R K subset.eq K$ stated just before."
+    },
+    {
+      "id": "image-additive-subgroup-of-s",
+      "printed_page": "20",
+      "place": "2.6 Lemma, proof of (ii)",
+      "original": "We have already seen that $im phi.alt$ is an additive subgroup of $R$.",
+      "corrected": "We have already seen that $im phi.alt$ is an additive subgroup of $S$.",
+      "reason": "The image of $phi.alt: R -> S$ lies in $S$; p. 19 says that $im phi.alt$ is a subgroup of $S^+$.",
+      "verified_by": "Text of p. 19; the statement 2.6(ii) itself."
+    },
+    {
+      "id": "kernel-precisely-italic-b",
+      "printed_page": "21",
+      "place": "§2, the natural homomorphism of $A$ onto $A \\/ B$",
+      "original": "with kernel precisely B (upright B)",
+      "corrected": "with kernel precisely $B$",
+      "reason": "Misprint: the subgroup $B$ is set in roman type.",
+      "verified_by": "Every other occurrence of $B$ in the paragraph is italic."
+    },
+    {
+      "id": "kernel-of-restriction-prime",
+      "printed_page": "24",
+      "place": "2.10 Theorem, proof",
+      "original": "that is, $ker nu = S inter J$",
+      "corrected": "that is, $ker nu' = S inter J$",
+      "reason": "Misprint: the kernel computed is that of the restriction $nu'$ of $nu$ to $S$ (the kernel of $nu$ is $J$); the prime is missing, its space is left in the line.",
+      "verified_by": "The preceding sentence ('The kernel of $nu'$ consists of all elements in $S$ …')."
+    },
+    {
+      "id": "power-set-of-a-to-b",
+      "printed_page": "25",
+      "place": "§2, before 2.12 Theorem, the induced map on subsets",
+      "original": "a map from the set $cal(P) lr((X))$ of subsets of $X$ to $cal(P) lr((Y))$",
+      "corrected": "a map from the set $cal(P) lr((A))$ of subsets of $A$ to $cal(P) lr((B))$",
+      "reason": "The map $X |-> f(X)$ is defined on all subsets of $A$ and takes values among the subsets of $B$; $X$ and $Y$ are particular subsets of $A$ and $B$.",
+      "verified_by": "The definitions of $f(X)$ and $f^(-1)(Y)$ just before; their use in 2.12, where $f = phi.alt$ is applied to subrings of $R$ and of $im phi.alt$."
+    },
+    {
+      "id": "inverse-power-set-map-b-to-a",
+      "printed_page": "25",
+      "place": "§2, before 2.12 Theorem, the inverse image map",
+      "original": "$f^(-1): cal(P) lr((Y)) -> cal(P) lr((X))$",
+      "corrected": "$f^(-1): cal(P) lr((B)) -> cal(P) lr((A))$",
+      "reason": "As in the previous correction: the inverse image map goes from the subsets of $B$ to the subsets of $A$.",
+      "verified_by": "The definition of $f^(-1)(Y)$ for $Y subset.eq B$."
+    },
+    {
+      "id": "preimage-contains-kernel",
+      "printed_page": "25",
+      "place": "2.12 Theorem, proof",
+      "original": "$phi.alt^(-1)(U) gt.eq.slant phi.alt^(-1)({0}) = K$",
+      "corrected": "$phi.alt^(-1)(U) supset.eq phi.alt^(-1)({0}) = K$",
+      "reason": "Misprint: the relation is inclusion of sets, obtained from (ii) above ($Y subset.eq Y' => f^(-1)(Y) subset.eq f^(-1)(Y')$).",
+      "verified_by": "Statement (ii) on the same page; the claim that $phi.alt^(-1)(U)$ contains $K$."
+    },
+    {
+      "id": "intersection-lemma-then",
+      "printed_page": "26",
+      "place": "2.13 Lemma (i)",
+      "original": "The $inter.big_(lambda in italic(Lambda)) S_lambda$ is a subring (resp. ideal) of $R$.",
+      "corrected": "Then $inter.big_(lambda in italic(Lambda)) S_lambda$ is a subring (resp. ideal) of $R$.",
+      "reason": "Misprint.",
+      "verified_by": "Sense of the sentence; (ii) reads 'Then …'."
+    },
+    {
+      "id": "intersection-proof-index",
+      "printed_page": "26",
+      "place": "2.13 Lemma, proof of (i)",
+      "original": "$0 in inter.big_(lambda in italic(Lambda)) S$ which is therefore non-empty",
+      "corrected": "$0 in inter.big_(lambda in italic(Lambda)) S_lambda$ which is therefore non-empty",
+      "reason": "Misprint: the index $lambda$ of $S_lambda$ is missing.",
+      "verified_by": "All other occurrences of the intersection in the lemma and the proof."
+    },
+    {
+      "id": "has-a-one-roman",
+      "printed_page": "30",
+      "place": "Exercise 11",
+      "original": "assuming $R$ has $a$ 1, … possibly without $a$ 1 (the article in italics)",
+      "corrected": "assuming $R$ has a $1$, … possibly without a $1$",
+      "reason": "Misprint: the article 'a' is set in italics, like a variable.",
+      "verified_by": "The same phrase in roman type in Exercise 10 ('a ring without a 1') and on pp. 12, 17."
+    },
+    {
+      "id": "maximal-ideal-proper",
+      "printed_page": "31",
+      "place": "Exercise 12",
+      "original": "An ideal $M$ of a ring $R$ is called _maximal_ if there are no ideals $J$ of $R$ satisfying $M subset J subset R$.",
+      "corrected": "An ideal $M$ of a ring $R$ is called _maximal_ if $M != R$ and there are no ideals $J$ of $R$ satisfying $M subset J subset R$.",
+      "reason": "As printed the definition does not exclude $M = R$: no ideal $J$ satisfies $R subset J$, so $R$ itself would be maximal, while $R \\/ R = {0}$ is not a field, and the equivalence to be deduced fails for $M = R$. The later uses need $M != R$: Exercise 13\\* (every commutative ring with $1 != 0$ has a maximal ideal and so maps onto a field), Exercise 12 of Chapter 4 (there $p in R^*$ may be a unit, and $p R = R$ must not be maximal) and Exercise 16\\*\\* of Chapter 6 ($R \\/ J$ is a field).",
+      "verified_by": "N. Jacobson, Basic Algebra I, 2nd ed. (W. H. Freeman, 1985), §2.7, Exercise 15: a maximal ideal is a proper ideal $I$ with no proper ideal $I' supset I$, and $I$ is maximal if and only if $R \\/ I$ is a field. checks/lean/RingsModules/MaximalIdeals.lean: bookMaximal_iff_isField (the corrected exercise), printed_exercise_fails (the printed reading fails for $M = R$ in every commutative ring with $1$); checks/sage/ch01-04.py, section_ch2 (ideals of $ZZ$ and of $GF(p)[x]$) and section_ch4_exercises (Exercise 12 of Chapter 4)."
+    },
+    {
+      "id": "extension-of-exercise-12",
+      "printed_page": "31",
+      "place": "Exercise 14\\*",
+      "original": "Prove the following extension of Example 12: … Extend the rest of the example correspondingly.",
+      "corrected": "Prove the following extension of Exercise 12: … Extend the rest of the exercise correspondingly.",
+      "reason": "The statement extended is Exercise 12 (a commutative ring with 1 is a field if and only if it has exactly two ideals); the chapter has no Example 12, and the book cites its exercises as 'Exercise 10', 'Exercise 11'.",
+      "verified_by": "Exercise 12 on the same page; references on pp. 28–29."
+    },
+    {
+      "id": "coordinate-projection-tuple",
+      "printed_page": "33",
+      "place": "§1, the coordinate projections",
+      "original": "$pi_i: (r_i, ..., r_n) -> r_i$",
+      "corrected": "$pi_i: (r_1, ..., r_n) -> r_i$",
+      "reason": "Misprint: the first entry of the n-tuple is $r_1$.",
+      "verified_by": "The definition of $R$ as the Cartesian product of $R_1, ..., R_n$ on the same page; the printed subscript is the italic $i$ of $pi_i$ and of the image $r_i$, not the digit 1 of $r_1$ in the display above."
+    },
+    {
+      "id": "remark-ambiguous-sum",
+      "printed_page": "34",
+      "place": "Remark after Definition 3.1",
+      "original": "Then the symbol $r + s$ is ambiguous",
+      "corrected": "Then the symbol $r_1 + s_1$ is ambiguous",
+      "reason": "Misprint: the subscripts are dropped; the sentence before names the elements $r_1$ and $s_1$.",
+      "verified_by": "Sense of the Remark."
+    },
+    {
+      "id": "polynomial-ring-sum-index",
+      "printed_page": "37",
+      "place": "Definition 3.4, first line of the operations",
+      "original": "$(r_0, r_i, ...) + (s_0, s_1, ...) = (r_0 + s_0, r_1 + s_1, ...)$",
+      "corrected": "$(r_0, r_1, ...) + (s_0, s_1, ...) = (r_0 + s_0, r_1 + s_1, ...)$",
+      "reason": "Misprint: the second entry of the sequence is $r_1$.",
+      "verified_by": "The other entries of the display; the printed subscript is the italic $i$, unlike the digit 1 of $s_1$ in the same line."
+    },
+    {
+      "id": "associativity-summation-index",
+      "printed_page": "38",
+      "place": "Proof of Theorem 3.5, the display for $(r(s t))_n$",
+      "original": "$(r(s t))_n = sum_(k + l = n) r_k (s t)_l = sum_(k + l = n) r_k (sum_(l + j = l) s_l t_j)$",
+      "corrected": "$(r(s t))_n = sum_(k + i = n) r_k (s t)_i = sum_(k + i = n) r_k (sum_(l + j = i) s_l t_j)$",
+      "reason": "The inner sum reuses the outer summation index $l$ (and runs over $l + j = l$). With $i$ for the outer index, as in the display for $((r s) t)_n$ above, the inner sum is $(s t)_i$ and the last line $sum_(k + l + j = n) r_k s_l t_j$ is unchanged.",
+      "verified_by": "The definition of the product in Definition 3.4; the parallel display for $((r s) t)_n$. The printed outer indices and the subscript of $(s t)$ are the tall letter $l$, unlike the $i$ of $(r s)_i$ above. checks/sage/ch01-04.py, section_ch3: the corrected display, $(r(s t))_n = sum_(k + i = n) r_k (s t)_i = sum_(k + l + j = n) r_k s_l t_j = ((r s) t)_n$, as identities in the free (noncommutative) algebra on $r_0, ..., t_3$, $n <= 6$."
+    },
+    {
+      "id": "operations-in-r-bar",
+      "printed_page": "39",
+      "place": "Before the display $(r_0, r_1, ..., r_n, 0, ...) = ...$",
+      "original": "The definition of the operations in $R$ then shows that",
+      "corrected": "The definition of the operations in $macron(R)$ then shows that",
+      "reason": "Misprint: the bar is missing; the products in the display are computed in the ring of sequences $macron(R)$.",
+      "verified_by": "Sense of the passage; Proof of Theorem 3.5."
+    },
+    {
+      "id": "notation-r-bar",
+      "printed_page": "39",
+      "place": "Notation before Definition 3.6",
+      "original": "we shall denote the ring $R$ by $R[x]$",
+      "corrected": "we shall denote the ring $macron(R)$ by $R[x]$",
+      "reason": "Misprint: the bar is missing; $R[x]$ names the ring of sequences $macron(R)$, not the coefficient ring $R$.",
+      "verified_by": "Sense of the Notation (the elements of $R$ are identified with constant polynomials in $R[x]$)."
+    },
+    {
+      "id": "degree-proof-missing-x",
+      "printed_page": "40",
+      "place": "Proof of Lemma 3.7, the display for $p$",
+      "original": "$p = r_0 + r_1 + dots.c + r_n x^n$",
+      "corrected": "$p = r_0 + r_1 x + dots.c + r_n x^n$",
+      "reason": "Misprint: the factor $x$ of the linear term is missing.",
+      "verified_by": "The display for $q$ in the next line and Definition 3.6."
+    },
+    {
+      "id": "division-leading-coefficient",
+      "printed_page": "40",
+      "place": "Proof of Lemma 3.8, the display for $b$",
+      "original": "$b = b_0 + b_1 x + dots.c + b_l x^l quad (b_1 != 0)$",
+      "corrected": "$b = b_0 + b_1 x + dots.c + b_l x^l quad (b_l != 0)$",
+      "reason": "Misprint: the leading coefficient is $b_l$; the proof inverts $b_l$.",
+      "verified_by": "The display for $a$ above ($a_n != 0$) and the use of $b_l^(-1)$ on p. 41; the printed subscript in $(b_1 != 0)$ is the upright digit 1, as in $b_1 x$, against the italic $l$ of $b_l x^l$."
+    },
+    {
+      "id": "remainder-theorem-reference",
+      "printed_page": "41",
+      "place": "Lemma 3.9",
+      "original": "in Theorem 3.8 take $b = x - c$",
+      "corrected": "in Lemma 3.8 take $b = x - c$",
+      "reason": "Wrong kind in the reference: 3.8 is a Lemma.",
+      "verified_by": "The head of 3.8 on p. 40."
+    },
+    {
+      "id": "theta-product-summation-index",
+      "printed_page": "43",
+      "place": "Proof that $theta$ is a homomorphism, the display for $theta(a b)(r)$",
+      "original": "$(sum_(j = 0)^n b_k r^k)$",
+      "corrected": "$(sum_(k = 0)^n b_k r^k)$",
+      "reason": "Misprint: the summation index of the second factor is $k$.",
+      "verified_by": "Summand $b_k r^k$; $b = sum_(i = 0)^n b_i x^i$."
+    },
+    {
+      "id": "matrix-ring-ideals-identity",
+      "printed_page": "44",
+      "place": "§3, Remarks, 2",
+      "original": "But the interested reader may show that the only ideals of $bf(M)_n lr((R))$ are the subsets $bf(M)_n lr((J))$ for $J lt.closed R$.",
+      "corrected": "But the interested reader may show that if $R$ has a $1$ the only ideals of $bf(M)_n lr((R))$ are the subsets $bf(M)_n lr((J))$ for $J lt.closed R$.",
+      "reason": "False without an identity: if $R != {0}$ has zero multiplication and $n >= 2$, every additive subgroup of $bf(M)_n lr((R))$ is an ideal, e.g. the matrices with zeros outside the $(1, 1)$ position, which is not of the form $bf(M)_n lr((J))$. With a $1$ the statement is the standard one (the matrix units $E_(i j)$ of Remark 3 move any entry of a matrix of the ideal to any position).",
+      "verified_by": "Counterexample above; the authors themselves contrast the cases with and without $1$ in Exercise 11. T. Y. Lam, A First Course in Noncommutative Rings, 2nd ed. (Springer, 2001), Theorem (3.1) (rings with identity: every ideal of $bf(M)_n lr((R))$ is $bf(M)_n lr((J))$ for a unique ideal $J$). checks/sage/ch01-04.py, section_ch3: every ideal of $bf(M)_2 lr((ZZ_n))$ ($n <= 6$) and of $bf(M)_3 lr((ZZ_2))$ is of this form (all principal ideals computed); the printed statement refuted over the subring ${0, 2}$ of $ZZ_4$ (zero multiplication) and over $2 ZZ$."
+    },
+    {
+      "id": "quotient-of-direct-sum-brackets",
+      "printed_page": "47",
+      "place": "Exercise 10",
+      "original": "$R_1 plus.o R_2 \\/ J_1 plus.o J_2 tilde.equiv R_1 \\/ J_1 plus.o R_2 \\/ J_2$",
+      "corrected": "$(R_1 plus.o R_2) \\/ (J_1 plus.o J_2) tilde.equiv R_1 \\/ J_1 plus.o R_2 \\/ J_2$",
+      "reason": "Without brackets the left-hand side reads $R_1 plus.o (R_2 \\/ J_1) plus.o J_2$, which has no meaning ($J_1$ is not an ideal of $R_2$); the quotient of $R_1 plus.o R_2$ by its ideal $J_1 plus.o J_2$ is meant, as the right-hand side, read in the same way, shows.",
+      "verified_by": "Sense of the exercise; the same omission in the quotients of Worked Example 2 of Chapter 4 (p. 66)."
+    },
+    {
+      "id": "polynomial-ring-field-bold",
+      "printed_page": "50",
+      "place": "§1, (2) Polynomial rings",
+      "original": "integral domains of the form $k[x_1, ..., x_n]$ (italic $k$)",
+      "corrected": "integral domains of the form $kk[x_1, ..., x_n]$",
+      "reason": "Misprint of fount: the field is set in bold upright throughout, and the same ring on p. 67 has a bold $kk$.",
+      "verified_by": "p. 67 (Remark after Worked Examples); notation of the book."
+    },
+    {
+      "id": "integers-however-space",
+      "printed_page": "55",
+      "place": "§3, paragraph before 4.5",
+      "original": "the definition of 'prime' for integers.However,",
+      "corrected": "the definition of 'prime' for integers. However,",
+      "reason": "Misprint: the space after the full stop is missing.",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "field-ufd-in-trivial-way",
+      "printed_page": "55",
+      "place": "Remarks after 4.6, 1",
+      "original": "Thus every field is a UFD is a rather trivial way.",
+      "corrected": "Thus every field is a UFD in a rather trivial way.",
+      "reason": "Misprint.",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "prime-definition-letter",
+      "printed_page": "57",
+      "place": "4.7 Definition",
+      "original": "An element $r$ of an integral domain $R$ is called prime (in $R$) if (i) $r$ is neither zero nor a unit, and (ii) whenever $a, b in R$ and $p|a b$, then either $p|a$ or $p|b$.",
+      "corrected": "An element $p$ of an integral domain $R$ is called prime (in $R$) if (i) $p$ is neither zero nor a unit, and (ii) whenever $a, b in R$ and $p|a b$, then either $p|a$ or $p|b$.",
+      "reason": "The element is named $r$ but condition (ii) is stated for $p$; the two occurrences of $r$ are changed to $p$, the letter of the property just before the definition and of 4.8 and 4.9.",
+      "verified_by": "Sense of the definition; the paragraph before it, 4.8, 4.9."
+    },
+    {
+      "id": "product-of-irreducibles",
+      "printed_page": "58",
+      "place": "Proof of 4.10",
+      "original": "the form 'a unit times a product or irreducibles'",
+      "corrected": "the form 'a unit times a product of irreducibles'",
+      "reason": "Misprint.",
+      "verified_by": "Sense of the sentence; the same phrase in the proof of 4.16."
+    },
+    {
+      "id": "associated-or-with",
+      "printed_page": "58",
+      "place": "Proof of 4.10",
+      "original": "$r$ is associated either with some $a_i$ of with some $b_j$",
+      "corrected": "$r$ is associated either with some $a_i$ or with some $b_j$",
+      "reason": "Misprint.",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "bezout-coefficients",
+      "printed_page": "61",
+      "place": "Proof of 4.15",
+      "original": "Hence we have $1 = p s + a t$ for suitable $r, s in R$.",
+      "corrected": "Hence we have $1 = p s + a t$ for suitable $s, t in R$.",
+      "reason": "The coefficients of $1 = p s + a t$ are $s$ and $t$, as the next equation $b = p s b + t a b$ uses them; $r$ does not occur.",
+      "verified_by": "The next equation of the proof."
+    },
+    {
+      "id": "gaussian-first-quotient",
+      "printed_page": "66",
+      "place": "Worked Example 2, the first quotient",
+      "original": "$11 + 7i \\/ 3 + 7i = (11 + 7i)(3 - 7i) \\/ 58 = (82 - 56i) \\/ 58.$",
+      "corrected": "$(11 + 7i) \\/ (3 + 7i) = (11 + 7i)(3 - 7i) \\/ 58 = (82 - 56i) \\/ 58.$",
+      "reason": "Without brackets the left-hand side reads $11 + (7i \\/ 3) + 7i$; the quotient of the two Gaussian integers is meant, as the right-hand side shows.",
+      "verified_by": "$(11 + 7i)(3 - 7i) = 82 - 56i$, $|3 + 7i|^2 = 58$ (direct computation; checks/sage/ch01-04.py, section_ch4_examples, where the unbracketed reading $11 + (7 \\/ 3 + 7) i$ is refuted)."
+    },
+    {
+      "id": "gaussian-second-quotient",
+      "printed_page": "66",
+      "place": "Worked Example 2, the second quotient",
+      "original": "$3 + 7i \\/ 1 + 3i = (3 + 7i)(1 - 3i) \\/ 10 = (24 - 2i) \\/ 10,$",
+      "corrected": "$(3 + 7i) \\/ (1 + 3i) = (3 + 7i)(1 - 3i) \\/ 10 = (24 - 2i) \\/ 10,$",
+      "reason": "As in the first quotient: the brackets of numerator and denominator are missing.",
+      "verified_by": "$(3 + 7i)(1 - 3i) = 24 - 2i$, $|1 + 3i|^2 = 10$ (direct computation; checks/sage/ch01-04.py, section_ch4_examples, where the unbracketed reading $3 + 10 i$ is refuted)."
+    },
+    {
+      "id": "diagram-below",
+      "printed_page": "65",
+      "place": "§5, the worked example «the ring of Gaussian integers is an ED», verification of *ED2*",
+      "original": "(see diagram overleaf)",
+      "corrected": "(see diagram below)",
+      "reason": "The diagram of the squares stands on p. 66 of the printed edition, overleaf; in this edition it follows the paragraph on its page, so the reference is made independent of the page break.",
+      "verified_by": "The printed text; the diagram follows the paragraph in this edition."
+    },
+    {
+      "id": "modules-intro-list-comma",
+      "printed_page": "69",
+      "place": "Chapter 5, introduction",
+      "original": "looking at substructures homomorphisms and quotient structures",
+      "corrected": "looking at substructures, homomorphisms and quotient structures",
+      "reason": "Misprint: a comma missing in a list.",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "modules-ideology",
+      "printed_page": "69",
+      "place": "§1, first paragraph",
+      "original": "an introductory tract for a new idealogy",
+      "corrected": "an introductory tract for a new ideology",
+      "reason": "Misprint.",
+      "verified_by": "The book's Index: «ideology, 69»."
+    },
+    {
+      "id": "module-action-ring-homomorphism",
+      "printed_page": "71",
+      "place": "§1, Remarks, 2",
+      "original": "and *M3* and *M4* tell us that this map is a ring homomorphism; *M4* simply says that $phi.alt$ maps the 1 of $R$ to $1_(End M)$",
+      "corrected": "and *M2* and *M3* tell us that this map is a ring homomorphism; *M4* simply says that $phi.alt$ maps the 1 of $R$ to $1_(End M)$",
+      "reason": "By (†), *M2* says $phi.alt(r_1 + r_2) = phi.alt(r_1) + phi.alt(r_2)$ and *M3* says $phi.alt(r_1 r_2) = phi.alt(r_1) phi.alt(r_2)$; these make $phi.alt$ a ring homomorphism. *M4* is the condition $phi.alt(1) = 1_(End M)$, which the same sentence treats separately.",
+      "verified_by": "Definition 5.1 and equation (†)."
+    },
+    {
+      "id": "linear-operations-make",
+      "printed_page": "72",
+      "place": "§1, Examples, 4",
+      "original": "the operations described made the set End $V$ of all linear transformations of $V$ into a $kk$-algebra",
+      "corrected": "the operations described make the set End $V$ of all linear transformations of $V$ into a $kk$-algebra",
+      "reason": "Misprint: the tense of the sentence («it is easy to see that … and that the operations described make …»).",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "k-x-module-remark-2",
+      "printed_page": "73",
+      "place": "§1, Examples, 4",
+      "original": "in the way already discussed (see Remark 3 above)",
+      "corrected": "in the way already discussed (see Remark 2 above)",
+      "reason": "A module made from a ring homomorphism into an endomorphism ring is discussed in Remark 2 (p. 71); Remark 3 lists consequences of the axioms.",
+      "verified_by": "Remarks 2 and 3 on p. 71."
+    },
+    {
+      "id": "z-module-page",
+      "printed_page": "74",
+      "place": "§2, Examples, 2",
+      "original": "If $A$ is an Abelian group considered as a $ZZ$-module as described on p. 45",
+      "corrected": "If $A$ is an Abelian group considered as a $ZZ$-module as described on p. 71",
+      "reason": "Wrong page: the $ZZ$-module structure of an Abelian group is described in Example 2 of §1 (p. 71); p. 45 is about algebras over a field.",
+      "verified_by": "Pages 45 and 71 of the book."
+    },
+    {
+      "id": "exercise-5-8-last-summand",
+      "printed_page": "83",
+      "place": "Exercises for Chapter 5, 8",
+      "original": "prove that $M = L_1 plus.o dots.c plus.o L_k plus.o N_1 plus.o dots.c plus.o N_1$",
+      "corrected": "prove that $M = L_1 plus.o dots.c plus.o L_k plus.o N_1 plus.o dots.c plus.o N_l$",
+      "reason": "Misprint: the last summand of $N = N_1 plus.o dots.c plus.o N_l$ is $N_l$.",
+      "verified_by": "The hypothesis of the exercise."
+    },
+    {
+      "id": "free-definition-article",
+      "printed_page": "89",
+      "place": "Definition 6.6 (ii)",
+      "original": "every map of $X$ into an $R$-module extends to a $R$-homomorphism",
+      "corrected": "every map of $X$ into an $R$-module extends to an $R$-homomorphism",
+      "reason": "Misprint: the book writes «an $R$-homomorphism» throughout, in the next sentence too.",
+      "verified_by": "The same item of Definition 6.6."
+    },
+    {
+      "id": "free-sum-basis-place",
+      "printed_page": "91",
+      "place": "Proof of Corollary 6.9",
+      "original": "Let $e_i$ denote the $s$-tuple whose only non-zero coordinate is a 1 in the $s$-th place.",
+      "corrected": "Let $e_i$ denote the $s$-tuple whose only non-zero coordinate is a 1 in the $i$-th place.",
+      "reason": "The next sentence, $(r_1, ..., r_s) = sum r_i e_i$, needs the 1 of $e_i$ in the $i$-th place, as in the proof of Theorem 6.8.",
+      "verified_by": "Proof of Theorem 6.8, p. 90."
+    },
+    {
+      "id": "zn-not-free-condition",
+      "printed_page": "92",
+      "place": "§3, Remarks, 5",
+      "original": "Although $ZZ_n$ is free as $ZZ_n$-module, it is not free as $ZZ$-module if $n != 0$.",
+      "corrected": "Although $ZZ_n$ is free as $ZZ_n$-module, it is not free as $ZZ$-module if $n > 1$.",
+      "reason": "$ZZ_n$ is defined for positive $n$ (Ring Example 2), so «$n != 0$» excludes nothing, and $ZZ_1 = {0}$ is free, on the empty set. For $n > 1$ the argument of the remark applies: every non-empty subset of $ZZ_n$ is linearly dependent over $ZZ$ since $n x = 0$, and the empty set generates only ${0} != ZZ_n$.",
+      "verified_by": "Remark 2 after Definition 6.6 (p. 89); Ring Example 2 (p. 6)."
+    },
+    {
+      "id": "invariant-basis-number-nonzero-ring",
+      "printed_page": "96",
+      "place": "Exercises for Chapter 6, 16",
+      "original": "Let $R$ be a commutative ring with 1 and let $M$ be a free $R$-module.",
+      "corrected": "Let $R$ be a commutative ring with $1 != 0$ and let $M$ be a free $R$-module.",
+      "reason": "The book counts ${0}$ as a ring with $1 = 0$ (Chapter 1, Exercise 6). For $R = {0}$ every $R$-module is ${0}$, and both $emptyset$ and ${0}$ freely generate it (${0}$ generates ${0}$ and, as $R$ has no non-zero element, is linearly independent), so (i) and (ii) fail; the maximal ideal of (i) exists only for $1 != 0$ (Chapter 2, Exercise 13). The remark on p. 92 that cites this exercise states it for 'any commutative ring with $1 != 0$'.",
+      "verified_by": "Chapter 1, Exercise 6; Chapter 2, Exercise 13; Remark 6 after Corollary 6.9 (p. 92); Theorem 6.8 and Remark 2 after Definition 6.6 (the zero module is freely generated by the empty set). Checked in checks/sage/ch05-09.py (section_ch06) and checks/lean/RingsModules/FreeModules.lean (zero_ring_bases: over ZMod 1, bases of 0 and of 1 elements)."
+    },
+    {
+      "id": "rank-proof-combination-of-x-m",
+      "printed_page": "101",
+      "place": "Proof of 7.2, «If we express the left-hand side as a linear combination of …»",
+      "original": "as a linear combination of $x_1, ..., x_n$",
+      "corrected": "as a linear combination of $x_1, ..., x_m$",
+      "reason": "Misprint: the left-hand side $sum_(i=2)^m t_i y_i$, with $y_i = r_i x_1 + s_i x_i$, is a combination of the elements of $X = {x_1, ..., x_m}$, $m > n$; the sentence goes on with the coefficients of $x_i$ for $i >= 2$, and the next one concludes that ${x_1, ..., x_m}$ is linearly dependent.",
+      "verified_by": "Sense of the proof; the definitions of $X$ and $y_i$ on the same page."
+    },
+    {
+      "id": "matrix-map-ring-isomorphism",
+      "printed_page": "103",
+      "place": "§2, paragraph after the products of endomorphisms",
+      "original": "the map which associates with each endomorphism its matrix is a ring endomorphism of $End_R F$ onto $bf(M)_s lr((R))$",
+      "corrected": "the map which associates with each endomorphism its matrix is a ring isomorphism of $End_R F$ onto $bf(M)_s lr((R))$",
+      "reason": "The map goes from $End_R F$ to a different ring and is bijective by the preceding paragraph; the next sentence and p. 104 call it «this isomorphism», «our isomorphism».",
+      "verified_by": "Sense of the passage; the correspondence (2) is bijective and preserves sums and products (computation on p. 103)."
+    },
+    {
+      "id": "matrix-ring-bold-p104",
+      "printed_page": "104",
+      "place": "§2, sentence before (4)",
+      "original": "Because of our isomorphism between $End_R F$ and $M_s (R)$ (italic $M$)",
+      "corrected": "Because of our isomorphism between $End_R F$ and $bf(M)_s lr((R))$",
+      "reason": "Misprint of fount: the matrix ring is set in bold upright everywhere else (pp. 103, 104 twice, 106).",
+      "verified_by": "Notation of the book, the same page (7.4) and p. 103."
+    },
+    {
+      "id": "change-of-bases-last-index",
+      "printed_page": "109",
+      "place": "§3, last line of the display before «Thus the matrix of $bf(n)^*$ with respect to $bf(f)^*$»",
+      "original": "$= sum (X^(-1) A Y)_(l i) f_1^*$",
+      "corrected": "$= sum (X^(-1) A Y)_(l i) f_l^*$",
+      "reason": "Misprint: the summation index $l$ of the two lines above is printed as the digit 1 (an upright figure with a flag, as in $n_1^* = d_1 f_1^*$ at the foot of the page, against the italic $l$ of $f_l^*$ in the first two lines).",
+      "verified_by": "The printed text; $n_i^* = sum_l (X^(-1) A Y)_(l i) f_l^*$ follows from $f_k = sum_l hat(x)_(l k) f_l^*$."
+    },
+    {
+      "id": "deduce-7-1-full-stop",
+      "printed_page": "109",
+      "place": "§3, deduction of 7.1 from 7.10",
+      "original": "let $A$ be the matrix of $bf(n)$ with respect to $bf(f)$: Then by 7.10",
+      "corrected": "let $A$ be the matrix of $bf(n)$ with respect to $bf(f)$. Then by 7.10",
+      "reason": "Misprint: a colon before a new sentence beginning with a capital.",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "invariant-factors-zero-case",
+      "printed_page": "116",
+      "place": "Proof of 7.15, «whence $d_(i+1) v_i = v_(i+1) d'_(i+1)$»",
+      "original": "whence $d_(i+1) v_i = v_(i+1) d'_(i+1)$ and $d_(i+1) = v_i^(-1) v_(i+1) d'_(i+1)$. Hence $d_(i+1) tilde.op d'_(i+1)$.",
+      "corrected": "whence, if $e'_i != 0$, $d_(i+1) v_i = v_(i+1) d'_(i+1)$ and $d_(i+1) = v_i^(-1) v_(i+1) d'_(i+1)$. If $e'_i = 0$, then also $e_i = 0$, so that some $d_j$ and some $d'_k$ with $j, k <= i$ are zero, since $R$ has no divisors of zero; as $d_j divides d_(i+1)$ and $d'_k divides d'_(i+1)$, we get $d_(i+1) = 0 = d'_(i+1)$. Hence $d_(i+1) tilde.op d'_(i+1)$.",
+      "reason": "Gap in the proof: the step cancels $e'_i$ from $d_(i+1) v_i e'_i = v_(i+1) d'_(i+1) e'_i$, which is possible only if $e'_i != 0$. The case $e'_i = 0$ occurs whenever two of the $d_k$ are zero (for $D = D' = diag(1, 0, 0)$ and $i = 2$); in it $d_(i+1)$ and $d'_(i+1)$ are both zero, and the theorem holds.",
+      "verified_by": "Formal proof checks/lean/RingsModules/InvariantFactors.lean (associated_of_prod_associated, both cases, from formula (9) and the divisibility chains); random matrices over ZZ, QQ[x], GF(3)[x] and ZZ[i] in checks/sage/ch05-09.py (section_ch07)."
+    },
+    {
+      "id": "invariant-factors-divisibility-bar",
+      "printed_page": "118",
+      "place": "7.16 Definition",
+      "original": "with $d_1 | d_2 ... | d_u$",
+      "corrected": "with $d_1 divides d_2 divides dots.c divides d_u$",
+      "reason": "Misprint: the bar after $d_2$ is missing; everywhere else the chain is printed $d_1 | d_2 | dots.c | d_u$.",
+      "verified_by": "The printed text; 7.10, 7.15, §5, §8."
+    },
+    {
+      "id": "exercise-5-an-n-by-n",
+      "printed_page": "122",
+      "place": "Exercise 5",
+      "original": "let $A$ be a $n times n$ matrix over $R$",
+      "corrected": "let $A$ be an $n times n$ matrix over $R$",
+      "reason": "Misprint: the article before «$n times n$» (read «en by en») is «an», as in «an $s times s$ matrix» (7.4) and «an $s times t$ matrix» throughout the chapter.",
+      "verified_by": "Usage of the book."
+    },
+    {
+      "id": "exercise-8-first-column-comma",
+      "printed_page": "122",
+      "place": "Exercise 8",
+      "original": "with first column $r_1 ..., r_n$",
+      "corrected": "with first column $r_1, ..., r_n$",
+      "reason": "Misprint: the comma after $r_1$ is missing.",
+      "verified_by": "The same list «$r_1, ..., r_n$» earlier in the exercise."
+    },
+    {
+      "id": "classification-theorems-8-2-8-5",
+      "printed_page": "129",
+      "place": "Remarks after 8.6, 2",
+      "original": "Theorems 8.1 and 8.5 give us a classification of FG modules",
+      "corrected": "Theorems 8.2 and 8.5 give us a classification of FG modules",
+      "reason": "Wrong reference: 8.1 is the lemma on the quotient of a direct sum; the classification rests on the existence theorem 8.2 and the uniqueness theorem 8.5.",
+      "verified_by": "The remark itself uses the decomposition of 8.2 (M = M_1 ⊕ ⋯ ⊕ M_s with d_1 | ⋯ | d_s); the same pair is cited as «Theorems 8.2 and 8.5» on p. 132 and in Exercise 4."
+    },
+    {
+      "id": "z-modules-bold-z",
+      "printed_page": "132",
+      "place": "§3, first paragraph",
+      "original": "and as $Z$-modules (italic $Z$)",
+      "corrected": "and as $ZZ$-modules",
+      "reason": "Fount misprint: the integers are set in bold $ZZ$ everywhere else, in this sentence too («$ZZ_6 tilde.equiv ZZ_3 plus.o ZZ_2$»).",
+      "verified_by": "The printed text: the Z of «as $Z$-modules» is italic, while the integers are bold in the same sentence («$ZZ_6 tilde.equiv ZZ_3 plus.o ZZ_2$») and in «the $ZZ$-module» on pp. 126, 127, 134."
+    },
+    {
+      "id": "collecting-up-lemma-8-13",
+      "printed_page": "134",
+      "place": "Example after 8.13, last display",
+      "original": "$= ZZ_2 plus.o ZZ_12 plus.o ZZ_180$ by 8.12.",
+      "corrected": "$= ZZ_2 plus.o ZZ_12 plus.o ZZ_180$ by 8.13.",
+      "reason": "Wrong reference: 8.12 is Definitions (primary components); the bracketed summands are collected by the collecting-up lemma 8.13.",
+      "verified_by": "8.13 with coprime orders gives Z_4 ⊕ Z_3 ≅ Z_12 and Z_4 ⊕ Z_9 ⊕ Z_5 ≅ Z_180; the elementary divisors 2, 4, 4; 3, 9; 5 of Z_6 ⊕ Z_20 ⊕ Z_36 give the invariant factors 2 | 12 | 180, as the text says."
+    },
+    {
+      "id": "renumbered-z-prime-j2",
+      "printed_page": "135",
+      "place": "Proof of 8.14, third paragraph",
+      "original": "renumber the $Z'_j$ as $Z'_1, ..., Z'_(j_1)$, $Z'_(j_1 + 1), ..., Z_(j_2), ...$ similarly",
+      "corrected": "renumber the $Z'_j$ as $Z'_1, ..., Z'_(j_1)$, $Z'_(j_1 + 1), ..., Z'_(j_2), ...$ similarly",
+      "reason": "Misprint: a prime is missing; the list renumbers the summands $Z'_j$ of the second decomposition.",
+      "verified_by": "Display (9) on the same page: Z'_(j_t + 1) ⊕ ⋯ ⊕ Z'_(j_(t+1))."
+    },
+    {
+      "id": "p-t-plus-one-power",
+      "printed_page": "135",
+      "place": "Proof of 8.14, after (9)",
+      "original": "Since each summand has order a power of $p_t$, we can arrange the summands",
+      "corrected": "Since each summand has order a power of $p_(t+1)$, we can arrange the summands",
+      "reason": "Index slip: the summands of (9) form the $p_(t+1)$-component of $T$, $0 <= t < l$ (there is no $p_0$).",
+      "verified_by": "The preceding sentence «this being the p_(t+1)-component of T, for 0 ⩽ t < l» and the numbering Z_(i_t + 1), …, Z_(i_(t+1)) of p_(t+1)-power order."
+    },
+    {
+      "id": "polynomial-ring-bold-k",
+      "printed_page": "137",
+      "place": "Exercise 2(ii)",
+      "original": "considered as a $k[x]$-module (italic $k$)",
+      "corrected": "considered as a $kk[x]$-module",
+      "reason": "Fount misprint: the field is the bold $kk$ of 2(i) («a field $kk$ considered as a $kk$-module»).",
+      "verified_by": "The printed text: italic $k$ in 2(ii), bold $kk$ twice in 2(i); the same correction in Chapter 4 (p. 50)."
+    },
+    {
+      "id": "relation-coefficient-x-ji",
+      "printed_page": "138",
+      "place": "Exercise 11, second display",
+      "original": "$sum_(j=1)^l x_(j l) n_j = 0 quad (i = t + 1, ..., l)$",
+      "corrected": "$sum_(j=1)^l x_(j i) n_j = 0 quad (i = t + 1, ..., l)$",
+      "reason": "Misprint: the second index is the running $i$ of the display, as in the first display ($x_(j i)$, $i = 1, …, t$) and in Exercise 12; with $l$ the left side would not depend on $i$.",
+      "verified_by": "The printed subscript is the letter l of the upper limit, not the i of $x_(j i)$ in the first display; Exercise 12 has $x_(j i)$ as well."
+    },
+    {
+      "id": "generators-list-comma",
+      "printed_page": "138",
+      "place": "Exercise 12",
+      "original": "then ${n_1^*. ..., n_l^*}$ generates $N$",
+      "corrected": "then ${n_1^*, ..., n_l^*}$ generates $N$",
+      "reason": "Misprint: a full stop for the comma of the list.",
+      "verified_by": "The same list in Exercise 11 and «{n_1, …, n_l}» above."
+    },
+    {
+      "id": "coset-order-m1",
+      "printed_page": "140",
+      "place": "Proof of 9.2",
+      "original": "Since $p$ is prime, $m + M^*$ therefore has an order $p^gamma$",
+      "corrected": "Since $p$ is prime, $m_1 + M^*$ therefore has an order $p^gamma$",
+      "reason": "Misprint: the coset considered is $m_1 + M^*$ (the sentence before and display (2), $x m_1 in M^* <=> p^gamma divides x$).",
+      "verified_by": "Sense of the proof: the order ideal $r R$ just found is that of $m_1 + M^*$."
+    },
+    {
+      "id": "order-of-n1",
+      "printed_page": "141",
+      "place": "Proof of 9.2",
+      "original": "(In fact, the order of $n_i$ is precisely $p^gamma$.)",
+      "corrected": "(In fact, the order of $n_1$ is precisely $p^gamma$.)",
+      "reason": "Misprint: the element just constructed is $n_1 = m_1 - macron(m)$; the $n_i$ with $i >= 2$ have order $p^(alpha_i)$.",
+      "verified_by": "If $p^delta n_1 = 0$ with $delta < gamma$, then $p^delta m_1 = p^delta macron(m) in M^*$, against (2); so the order of $n_1$ is exactly $p^gamma$."
+    },
+    {
+      "id": "primary-decomposition-first-summand",
+      "printed_page": "142",
+      "place": "Proof of Theorem 8.2",
+      "original": "$T = T_l plus.o dots.c plus.o T_k,$",
+      "corrected": "$T = T_1 plus.o dots.c plus.o T_k,$",
+      "reason": "Misprint: italic $l$ for the subscript 1 (the summands are $T_1, ..., T_k$, one for each prime $p_i$; the next display starts with $T_1$).",
+      "verified_by": "The printed subscript is an italic $l$, unlike the numeral 1 of $T_1$, $T_(1 1)$ in the next display."
+    },
+    {
+      "id": "cancellation-isomorphic",
+      "printed_page": "145",
+      "place": "Proof of Lemma 9.4",
+      "original": "and have to show $N_1 = N_2$",
+      "corrected": "and have to show $N_1 tilde.equiv N_2$",
+      "reason": "Misprint: Lemma 9.4 asserts an isomorphism; $N_1$ and $N_2$ are arbitrary modules and need not be equal (the proof ends with $N_1 tilde.equiv N_2$).",
+      "verified_by": "Statement of 9.4 and the conclusions of both cases of the proof."
+    },
+    {
+      "id": "bold-integers-exercise-1",
+      "printed_page": "147",
+      "place": "Exercise 1",
+      "original": "Show that $Z plus.o M tilde.equiv M tilde.equiv {0} plus.o M$ (italic $Z$)",
+      "corrected": "Show that $ZZ plus.o M tilde.equiv M tilde.equiv {0} plus.o M$",
+      "reason": "Wrong fount: the integers are set in bold in the same exercise («$z_i in ZZ$», «a $ZZ$-module», «direct sum of $ZZ$»); italic $Z$ denotes nothing here.",
+      "verified_by": "The printed Z of «Z ⊕ M» is italic, the other Z's of the exercise bold."
+    },
+    {
+      "id": "conversion-table-subgroup-singular",
+      "printed_page": "152",
+      "place": "§1, conversion table, fifth row, right column",
+      "original": "finitely-generated (sub-)groups",
+      "corrected": "finitely-generated (sub-)group",
+      "reason": "Misprint: every other entry of the table is singular, among them its counterpart «finitely-generated (sub-)module» and «cyclic (sub-)group» below.",
+      "verified_by": "The printed text; the parallel entries of the table."
+    },
+    {
+      "id": "order-of-direct-sum-last-factor",
+      "printed_page": "154",
+      "place": "§3, display before «if $r >= 1$ and $n_i != 0$»",
+      "original": "$|C_(n_1) plus.o dots.c plus.o C_(n_r)| = n_1 ... n$",
+      "corrected": "$|C_(n_1) plus.o dots.c plus.o C_(n_r)| = n_1 ... n_r$",
+      "reason": "Misprint: the subscript of the last factor is missing; the order of the sum is the product of the orders of the r summands, written $n_1 ... n_r$ on the next page.",
+      "verified_by": "The printed text; $|A plus.o B| = |A|.|B|$ (the sentence before) and p. 155, line 3."
+    },
+    {
+      "id": "kernel-containment-sign",
+      "printed_page": "160",
+      "place": "Proof of 10.7",
+      "original": "Therefore $ker phi.alt >= ker epsilon.alt$.",
+      "corrected": "Therefore $ker phi.alt supset.eq ker epsilon.alt$.",
+      "reason": "Misprint: the statement is an inclusion of subgroups of $F$ ($phi.alt$ kills the generators $sum r_(j i) f_j$ of $ker epsilon.alt$), needed to apply 5.9; the book prints a slanted «greater than or equal» sign.",
+      "verified_by": "The printed text; sense of the proof (5.9 needs $ker nu = ker epsilon.alt subset.eq ker phi.alt$); the inclusions of Remark 1, p. 159, are printed ⊆."
+    },
+    {
+      "id": "single-torsion-invariant-hyphen",
+      "printed_page": "162",
+      "place": "Worked Example 1, last sentence",
+      "original": "there is a single-torsion invariant, namely 17.",
+      "corrected": "there is a single torsion invariant, namely 17.",
+      "reason": "Misprint: «single» qualifies «torsion invariant», the term of the chapter; Worked Example 2 has «the single torsion invariant 2».",
+      "verified_by": "The printed text; Worked Example 2, p. 163: «the single torsion invariant 2»."
+    },
+    {
+      "id": "exercise-6-corollary-8-11",
+      "printed_page": "165",
+      "place": "Exercise 6, last sentence",
+      "original": "Lemma 8.11 will be useful.",
+      "corrected": "Corollary 8.11 will be useful.",
+      "reason": "Wrong kind of statement: 8.11 is a corollary (p. 133: «8.11. Corollary. If $M = R m$ is cyclic, then $M_i = R(d_i m)$ is cyclic»: the primary components of a cyclic module are cyclic), the result needed to split $ZZ_n$; it is cited by its number for $C_12 = C_4 plus.o C_3$ on p. 155. The neighbouring lemmas 8.10 and 8.13 do not give cyclic summands.",
+      "verified_by": "The printed text, pp. 132–134 (8.10 Lemma, 8.11 Corollary, 8.12 Definitions, 8.13 Lemma)."
+    },
+    {
+      "id": "worked-example-3-third-basis-vector",
+      "printed_page": "164",
+      "place": "§5, Worked Example 3, the sentence after $U = X^(-1)$",
+      "original": "Therefore $x' = 7 x + 4 y + z$, $y' = 2 x + y$, $z' = z$ is the required basis of $F$, and $epsilon.alt(y') = 2 a + b$, $epsilon.alt(z') = c$.",
+      "corrected": "Therefore $x' = 7 x + 4 y + z$, $y' = 2 x + y$, $z' = x$ is the required basis of $F$. Since $x = 4 y' + z - x'$ and $N subset.eq chevron.l x', y' chevron.r$, we may replace $z'$ by $z$; then $epsilon.alt(y') = 2 a + b$, $epsilon.alt(z) = c$.",
+      "reason": "The required basis is the one whose matrix is $U$; the third column of the printed $U$ is $(1, 0, 0)$, so $z' = x$ and $epsilon.alt(z') = a$, not $z$ and $c$. Since $N = chevron.l x' chevron.r plus.o chevron.l 3 y' chevron.r$ lies in $chevron.l x', y' chevron.r$, the basis ${x', y', z}$ gives the same decomposition of $F \\/ N$, and the printed conclusion $A = chevron.l 2 a + b chevron.r plus.o chevron.l c chevron.r$ follows. (The basis of $U$ itself gives the second decomposition of the paragraph: $a = 2 a + b + c$ in $A$.)",
+      "verified_by": "The printed matrix $U$ (p. 164); checks/sage/ch10-12.py, section_10_text (the printed $z' = z$ refuted as the third column of $U$; ${x', y', z}$ a basis of $F$ with the same invariant factors 1, 3, 0; both decompositions); checks/lean/RingsModules/FiniteAbelianGroups.lean, we3_certificate."
+    },
+    {
+      "id": "lambda-j-coefficients",
+      "printed_page": "170",
+      "place": "Proof of 11.2, first paragraph",
+      "original": "If $sum_(j=1)^n lambda_j v_j = 0$ with $lambda_i in kk$",
+      "corrected": "If $sum_(j=1)^n lambda_j v_j = 0$ with $lambda_j in kk$",
+      "reason": "Index slip: the coefficients are $lambda_j$, indexed by the summation variable $j$; $i$ is the index of the summand $V_i$ in the same sentence ($y_i = sum lambda_j v_j$).",
+      "verified_by": "The rest of the paragraph: «this gives $lambda_j = 0$ for $j_(i-1) + 1 <= j <= j_i$ and so for all $j$»."
+    },
+    {
+      "id": "restriction-to-v-i",
+      "printed_page": "170",
+      "place": "Proof of 11.2, second paragraph",
+      "original": "Clearly $A_i$ is the matrix of the restriction $alpha|_V$ of $alpha$ to $V_i$",
+      "corrected": "Clearly $A_i$ is the matrix of the restriction $alpha|_(V_i)$ of $alpha$ to $V_i$",
+      "reason": "Misprint: the subscript $i$ of $V_i$ is missing; the restriction is to $V_i$, as the same sentence says.",
+      "verified_by": "The statement of 11.2: $A_i = M(alpha|_(V_i), bf(v)^((i)))$."
+    },
+    {
+      "id": "alpha-2-minus-2-iota",
+      "printed_page": "175",
+      "place": "Example after 11.9, second paragraph",
+      "original": "Since $min alpha_2$ therefore divides $(x - 2)^2$ and $alpha - 2 iota != 0$, we must have $min alpha_2 = (x - 2)^2$",
+      "corrected": "Since $min alpha_2$ therefore divides $(x - 2)^2$ and $alpha_2 - 2 iota != 0$, we must have $min alpha_2 = (x - 2)^2$",
+      "reason": "Index slip: the transformation of $V_2$ is $alpha_2$; $alpha$ is introduced only in the next paragraph ($alpha = alpha_1 plus.o alpha_2$ on $V_1 plus.o V_2$).",
+      "verified_by": "The preceding sentence: $(alpha_2 - 2 iota)(v_2) = v_3 != 0$."
+    },
+    {
+      "id": "lambda-i-in-bold-c",
+      "printed_page": "182",
+      "place": "Proof of 11.22",
+      "original": "for some $lambda_i in C$ (italic $C$)",
+      "corrected": "for some $lambda_i in CC$",
+      "reason": "Fount misprint: the complex field is set in bold $CC$ everywhere else, in this proof too («working over $CC$»).",
+      "verified_by": "Bold $CC$ in the same proof («working over $CC$») and in 11.13, 11.22."
+    },
+    {
+      "id": "union-up-to-r",
+      "printed_page": "182",
+      "place": "Proof of 11.22",
+      "original": "and so, if $bf(v) = union.big_(i=1)^k bf(v)^((i))$, then 11.2 gives",
+      "corrected": "and so, if $bf(v) = union.big_(i=1)^r bf(v)^((i))$, then 11.2 gives",
+      "reason": "Wrong upper limit: the decomposition in this proof has $r$ summands, $V = V_1 plus.o dots.c plus.o V_r$; $k$ does not occur.",
+      "verified_by": "The same proof: $alpha = alpha_1 plus.o dots.c plus.o alpha_r$ and $M(alpha, bf(v)) = J(lambda_1, n_1) plus.o dots.c plus.o J(lambda_r, n_r)$."
+    },
+    {
+      "id": "jcf-is-therefore",
+      "printed_page": "188",
+      "place": "Worked Example 1, last sentence",
+      "original": "The JCF therefore $mat(delim: \"[\", 2, 0, 0; 0, 1, 0; 0, 1, 1)$",
+      "corrected": "The JCF is therefore $mat(delim: \"[\", 2, 0, 0; 0, 1, 0; 0, 1, 1).$",
+      "reason": "Misprint: the verb and the full stop after the display are missing.",
+      "verified_by": "Sense of the sentence; checks/sage/ch10-12.py (section_11_text) and checks/lean/RingsModules/CanonicalForms.lean (a3_charpoly, a3_annihilators, a3_jcf): the matrix $A$ of the example has $ch A = (x - 2)(x - 1)^2$ and Jordan form $[2] plus.o J(1, 2)$."
+    },
+    {
+      "id": "subspace-of-dimension",
+      "printed_page": "189",
+      "place": "Worked Example 2, third paragraph",
+      "original": "(a vector subspace dimension $r$)",
+      "corrected": "(a vector subspace of dimension $r$)",
+      "reason": "Misprint: «of» is missing.",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "k-equals-c-bold",
+      "printed_page": "192",
+      "place": "Exercise 15",
+      "original": "hence (if $k = CC$) for finding a basis (italic $k$)",
+      "corrected": "hence (if $kk = CC$) for finding a basis",
+      "reason": "Fount misprint: the field is set in bold $kk$ everywhere else in the chapter.",
+      "verified_by": "The field is bold everywhere else, e.g. «$kk[x]$-module», «$kk[x]$» in Exercise 13."
+    },
+    {
+      "id": "diag-c-1-subscript",
+      "printed_page": "194",
+      "place": "§1, the display after «We can then find invertible $t times t$ matrices $X$ and $Y$»",
+      "original": "$X^(-1) A_x Y = diag(c_i, ..., c_t).$",
+      "corrected": "$X^(-1) A_x Y = diag(c_1, ..., c_t).$",
+      "reason": "Misprint in the first subscript: the invariant-factor matrix is $diag(c_1, ..., c_t)$.",
+      "verified_by": "The sentence before the display, «reduce $A_x$ to an invariant-factor matrix $diag(c_1, ..., c_t)$», and the orders $c_1, ..., c_t$ that follow."
+    },
+    {
+      "id": "first-stage-column-operation",
+      "printed_page": "198",
+      "place": "§3, Worked Example, first stage of the reduction of $x 1_4 - A$",
+      "original": "$R_1 <-> R_2$, $R_2 - (x - 2) R_1$, $R_4 + R_1$, $C_1 - (x - 1) C_2$",
+      "corrected": "$R_1 <-> R_2$, $R_2 - (x - 2) R_1$, $R_4 + R_1$, $C_2 - (x - 1) C_1$",
+      "reason": "Wrong column operation: after the row operations the first row is $(1, x - 1, 0, 0)$, and the entry $x - 1$ is cleared by subtracting $x - 1$ times column 1 from column 2 (in the notation of Chapter 7, §8, $C_i + c C_j$ adds $c$ times column $j$ to column $i$). $C_1 - (x - 1) C_2$ does not give the matrix printed after it.",
+      "verified_by": "checks/sage/ch10-12.py (section_12_text): every stage of the reduction recomputed from $x 1_4 - A$; with $C_2 - (x - 1) C_1$ each printed intermediate matrix is obtained, the column operations applied to $1_4$ give $Y$ with $X^(-1) (x 1_4 - A) Y = diag(1, 1, x - 1, (x - 1)^2 (x - 2))$, and the printed $X$ is recovered; $C_1 - (x - 1) C_2$ gives a first column $(-x^2 + 2 x, x^3 - 4 x^2 + 5 x - 2, -x + 1, -x^2 + 3 x - 2)$ instead. The identity for $X^(-1)$ and $Y$ is also proved in checks/lean/RingsModules/CanonicalForms.lean (a4_reduction)."
+    },
+    {
+      "id": "primary-invariants-full-stop",
+      "printed_page": "201",
+      "place": "§4, Worked Example, second paragraph",
+      "original": "The primary invariants of $V$ are thus $x - 1$, $(x - 1)^2$, $x - 2$ Therefore a primary rational canonical matrix",
+      "corrected": "The primary invariants of $V$ are thus $x - 1$, $(x - 1)^2$, $x - 2$. Therefore a primary rational canonical matrix",
+      "reason": "Missing full stop.",
+      "verified_by": "Sense of the sentence."
+    },
+    {
+      "id": "matrix-u-comma",
+      "printed_page": "201",
+      "place": "§4, Worked Example, the matrix $U$",
+      "original": "$U = mat(delim: \"[\", align: #right, 0, 0, 0, -1; 1, 1, 1, 1; -1, -1, 0, 0; 0, -1, -2, -1).$ and so $U^(-1) A U$ is the primary rational canonical form $P$",
+      "corrected": "$U = mat(delim: \"[\", align: #right, 0, 0, 0, -1; 1, 1, 1, 1; -1, -1, 0, 0; 0, -1, -2, -1),$ and so $U^(-1) A U$ is the primary rational canonical form $P$",
+      "reason": "Punctuation misprint: the sentence goes on after the display («and so …», p. 202), as after the matrices $T$ (p. 200) and $W$ (p. 202), which end with a comma.",
+      "verified_by": "Sense of the sentence; the displays of $T$ and $W$."
+    },
+    {
+      "id": "exercise-6-full-stop",
+      "printed_page": "203",
+      "place": "Exercise 6",
+      "original": "where $A = mat(delim: \"[\", align: #right, 0, 0, -1; 1, 1, 1; 1, 0, 2)$ Try out this method",
+      "corrected": "where $A = mat(delim: \"[\", align: #right, 0, 0, -1; 1, 1, 1; 1, 0, 2).$ Try out this method",
+      "reason": "Missing full stop after the display that ends the sentence.",
+      "verified_by": "Sense of the sentence; the other displays of the exercises end with their punctuation."
+    },
+    {
+      "id": "references-mac-lane",
+      "printed_page": "205",
+      "place": "References, entry 6",
+      "original": "MACLANE, S. and BIRKHOFF, G. (1967). _Algebra_, Macmillan, New York.",
+      "corrected": "MAC LANE, S. and BIRKHOFF, G. (1967). _Algebra_, Macmillan, New York.",
+      "reason": "The author's surname is Mac Lane, in two words.",
+      "verified_by": "The name as printed on the author's books, e.g. the title page of S. Mac Lane and I. Moerdijk, Sheaves in Geometry and Logic (Springer, 1992): «Saunders Mac Lane»."
+    }
+  ]
+}
